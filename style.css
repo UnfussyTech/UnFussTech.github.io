@@ -890,6 +890,67 @@ footer a:hover { color: var(--amber); }
 .barbara-point-text { font-size: 0.9rem; color: var(--mid); font-weight: 300; line-height: 1.6; }
 .barbara-point-text strong { color: var(--dark); font-weight: 500; }
 
+/* ── SOLAR ── */
+.solar-card {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  background: var(--amber-light);
+  border: 1px solid rgba(239,159,39,0.25);
+  border-radius: 24px;
+  padding: 2.25rem 2.5rem;
+  margin-top: 2.5rem;
+  position: relative;
+  overflow: hidden;
+}
+.solar-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 60% 90% at 0% 50%, rgba(239,159,39,0.18) 0%, transparent 70%);
+  pointer-events: none;
+}
+.solar-icon {
+  width: 76px; height: 76px;
+  background: var(--white);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.3rem;
+  flex-shrink: 0;
+  box-shadow: 0 6px 20px rgba(239,159,39,0.2);
+  position: relative;
+}
+.solar-card-title {
+  font-family: 'Lora', serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--dark);
+  position: relative;
+}
+.solar-card-desc {
+  font-size: 0.95rem;
+  color: var(--mid);
+  font-weight: 300;
+  line-height: 1.7;
+  margin: 0.35rem 0 0.9rem;
+  position: relative;
+}
+.solar-pill {
+  display: inline-block;
+  background: var(--white);
+  color: #92580a;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 100px;
+  border: 1px solid rgba(239,159,39,0.3);
+  position: relative;
+}
+
 /* ── RESPONSIVE ── */
 @media (max-width: 700px) {
   nav { padding: 14px 20px; }
@@ -904,4 +965,5 @@ footer a:hover { color: var(--amber); }
   .pricing-two-col-inner { grid-template-columns: 1fr; gap: 2.5rem; padding: 70px 20px; }
   .barbara-inner { grid-template-columns: 1fr; gap: 2rem; padding: 70px 20px; }
   .spreadsheet-mock { font-size: 0.7rem; }
+  .solar-card { flex-direction: column; text-align: center; padding: 1.75rem 1.5rem; gap: 1.25rem; }
 }
